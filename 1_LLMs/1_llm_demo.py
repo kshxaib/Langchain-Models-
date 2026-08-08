@@ -5,6 +5,6 @@ load_dotenv()
 
 llm = OpenAI(model_name="gpt-3.5-turbo-instruct")
 
-result = llm.invoke("Assalam o Alaikum, Bhaijaan App kaise hain?")
+result = llm.invoke("Something about the weather in India.")
 
 print(result)
